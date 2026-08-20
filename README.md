@@ -8,12 +8,10 @@ report once the call ends.
 
 - **Frontend:** React (Vite)
 - **Backend:** Node.js, Express, `ws` (WebSocket)
-- **STT:** OpenAI Whisper (`whisper-1`)
-- **LLM:** OpenAI `gpt-4o-mini` — drives the conversation, extracts structured
-  fields turn-by-turn, and generates the final report
-- **TTS:** OpenAI TTS (`tts-1`, `alloy` voice)
-
-Everything runs off a single `OPENAI_API_KEY` to keep setup to one credential.
+- **AI / LLM:** Google Gemini API
+- **Speech-to-Text:** Gemini API
+- **Text-to-Speech:** Gemini API
+Everything runs off a single `GEMINI_API_KEY` to keep setup to one credential.
 
 ## Setup
 
@@ -22,7 +20,7 @@ Requires Node 18+.
 ```bash
 # 1. Backend
 cd server
-cp .env.example .env      # then paste your OPENAI_API_KEY into .env
+cp .env.example .env      # then paste your GEMINI_API_KEY into .env
 npm install
 npm run dev                # starts on http://localhost:8787
 
